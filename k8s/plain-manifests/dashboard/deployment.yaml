@@ -16,7 +16,8 @@ spec:
     spec:
       containers:
         - name: dashboard
-          image: arsr319/finovra-dashboard:1.0.0
+          image: finovra-dashboard:local
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
           env:
