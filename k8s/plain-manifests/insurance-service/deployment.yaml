@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: insurance-service
-          image: finovra-insurance-service:local
+          image: finovra-insurance-service:2.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
