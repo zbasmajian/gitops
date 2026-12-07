@@ -1,2 +1,2 @@
 dashboard:
-  replicas: 3
+  replicas: 1
